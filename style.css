@@ -1,0 +1,73 @@
+/* Element Selector */
+body{
+    background: linear-gradient(135deg,#74b9ff,#a29bfe);
+    font-family: Tahoma, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Class Selector */
+.card{
+    width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+
+    border: 3px solid #6c5ce7;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    transition: 0.4s;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align: center;
+    color: #6c5ce7;
+}
+
+h2{
+    color: #0984e3;
+}
+
+p{
+    color: #2d3436;
+}
+
+ul{
+    color: #2d3436;
+    line-height: 1.8;
+}
+
+/* Class Selector */
+.edu{
+    text-align: center;
+    color: #636e72;
+}
+
+/* ID Selector */
+#profile{
+    display: block;
+    margin: 0 auto 20px auto; /* ทำให้รูปอยู่ตรงกลาง */
+
+    width: 180px;
+    height: 180px;
+
+    border: 5px solid #74b9ff;
+    border-radius: 50%;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+    object-fit: cover;
+}
+
+#profile:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
